@@ -1,4 +1,4 @@
-<img align="right" width="88" alt="A folded paper crane" src="https://raw.githubusercontent.com/yuanfoudev/xiaozhitiao/main/docs/crane.png">
+<img align="right" width="72" alt="A folded paper crane" src="./crane.svg">
 
 ### Hi, I'm Yuanfou 👋
 

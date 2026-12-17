@@ -2,8 +2,8 @@
 
 ### Hi, I'm Yuanfou 👋
 
-I’ve spent eight years building data products. These days, I also build small tools with AI to make it easier to write and share notes.
+I’ve spent eight years building data products. I also develop open-source software and write about what I learn.
 
-![Data Products](https://img.shields.io/badge/Data_Products-974B39?style=flat-square) ![Indie Development](https://img.shields.io/badge/Indie_Development-35665E?style=flat-square) ![AI-Assisted Coding](https://img.shields.io/badge/AI--Assisted_Coding-505A70?style=flat-square)
+![Data Product Manager](https://img.shields.io/badge/Data_Product_Manager-974B39?style=flat-square) ![Indie Developer](https://img.shields.io/badge/Indie_Developer-35665E?style=flat-square)
 
 [Blog](https://happyfou.com/) · [X](https://x.com/yuanfoudev)
